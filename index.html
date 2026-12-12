@@ -481,7 +481,7 @@
       const attempts = wrong ? (wrong === 1 ? " بعد محاولة خاطئة" : " بعد " + wrong + " محاولات خاطئة") : " من أول محاولة";
       document.getElementById("result-title").textContent = "أحسنت يا محقق " + playerName;
       document.getElementById("time").textContent = "كشفت المتسلل في " + duration + attempts;
-      const tweetText = "المحقق " + playerName + " كشف المتسلل في " + duration + attempts + " 🕵️\nجرّب تتفوق عليّ، وتعلّم أكثر في ورشة Linux Forensics الاثنين ١٤ ديسمبر مع @TuSecurityClub\nمن تصميم @CsMaysam\nhttps://cs-maysam.github.io/trace/";
+      const tweetText = "المحقق " + playerName + " كشف المتسلل في " + duration + attempts + " 🕵️\nجرّب تتفوق عليّ، وتعلّم أكثر في ورشة Linux Forensics الاثنين ١٤ ديسمبر مع @TuSecurityClub\nمن تصميم @CsMaysam\n#TuSecurityClub\nhttps://cs-maysam.github.io/trace/";
       document.getElementById("tweet").href = "https://twitter.com/intent/tweet?text=" + encodeURIComponent(tweetText);
     }
 
